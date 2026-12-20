@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+
+	<student>
+	
+	  <st_id>1</st_id>
+	  
+	  <std_Name>
+	    
+	    <FN>X</FN>
+	    <LN>Y</LN>
+	     
+	  
+	   </std_Name>
+	   
+	   <Clg_Name>Gls University</Clg_Name>
+	    
+	    </student>

@@ -1,0 +1,1 @@
+import rows from "./release.json";import type {Entry} from "./schema";export function published(){return rows as Entry[]}

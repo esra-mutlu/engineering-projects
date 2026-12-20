@@ -1,0 +1,619 @@
+[
+  {
+    "kind": "cert",
+    "id": "cert5",
+    "tr": [
+      "Yapay Zekâ ve Algoritmalarına Giriş",
+      "BTK Akademi",
+      "07.11.2026"
+    ],
+    "en": [
+      "Introduction to AI and Algorithms",
+      "BTK Akademi",
+      "07.11.2026"
+    ],
+    "group": 2,
+    "assets": [
+      "/cert5.webp"
+    ]
+  },
+  {
+    "kind": "cert",
+    "id": "cert4",
+    "tr": [
+      "Think Tech",
+      "Coderspace",
+      "15.12.2026"
+    ],
+    "en": [
+      "Think Tech",
+      "Coderspace",
+      "15.12.2026"
+    ],
+    "group": 2,
+    "assets": [
+      "/cert4.webp"
+    ]
+  },
+  {
+    "kind": "cert",
+    "id": "cert3",
+    "tr": [
+      "Üretken Yapay Zekâ ile Yeni Nesil İçerik Üretimi",
+      "Garanti BBVA",
+      "16 Aralık"
+    ],
+    "en": [
+      "Next-generation Content Creation with Generative AI",
+      "Garanti BBVA",
+      "16 December"
+    ],
+    "group": 2,
+    "assets": [
+      "/cert3.webp"
+    ]
+  },
+  {
+    "kind": "cert",
+    "id": "cert2",
+    "tr": [
+      "Python Programlama 201",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "en": [
+      "Python Programming 201",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "group": 1,
+    "assets": [
+      "/cert2.webp"
+    ]
+  },
+  {
+    "kind": "cert",
+    "id": "cert1",
+    "tr": [
+      "Python Programlama 101",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "en": [
+      "Python Programming 101",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "group": 1,
+    "assets": [
+      "/cert1.webp"
+    ]
+  },
+  {
+    "kind": "cert",
+    "id": "cert0",
+    "tr": [
+      "Prompt Mühendisliği",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "en": [
+      "Prompt Engineering",
+      "Turkcell Akademi",
+      "22.11.2026"
+    ],
+    "group": 1,
+    "assets": [
+      "/cert0.webp"
+    ]
+  },
+  {
+    "kind": "project",
+    "id": "mooving",
+    "tr": [
+      "Mooving",
+      "Flutter · Dart · Firebase · Codemagic",
+      "100’den fazla üye ve antrenörün kullandığı mobil uygulama ve gerçek zamanlı web yönetim paneli.",
+      "Mobil uygulamayı ve paneli sıfırdan geliştirdim. Üyeler antrenman ve beslenme programlarını görüntüleyebiliyor, su tüketimini ve aboneliklerini takip edebiliyor. Firebase Auth ile yetkilendirmeyi kurdum. Panelde değişen üye kayıtlarını Firestore üzerinden uygulamayla eşitledim. REST API entegrasyonlarını ve bildirimleri tamamladım. Codemagic ile derleme sürecini otomatikleştirip uygulamayı iki mağazada yayımladım."
+    ],
+    "en": [
+      "Mooving",
+      "Flutter · Dart · Firebase · Codemagic",
+      "A mobile app and live web dashboard used by over 100 gym members and trainers.",
+      "I built the app and dashboard from scratch. Members can view training and meal plans and track water intake and subscriptions. I implemented access control with Firebase Auth and synced membership changes from the dashboard through Firestore. I integrated REST APIs and notifications, automated builds with Codemagic and released the app on both stores."
+    ],
+    "group": 1,
+    "assets": [],
+    "featured": true
+  },
+  {
+    "kind": "project",
+    "id": "field",
+    "tr": [
+      "Saha Yönetim Sistemi",
+      "Flutter · GPS · Firestore · Google Maps",
+      "Osmangazi Belediyesi saha personeli için bölge kontrolü ve mesai takibi.",
+      "Geolocator ile konum izinlerini ve GPS akışını yönettim. Firestore üzerinden güncellenen işaretçileri Google Maps üzerinde gösterdim. Birim seçimi, personel doğrulaması, bölgeye giriş ve çıkış saatlerini gösteren dijital görev kartı ve merkez yönetim görünümü üzerinde çalıştım. Android paketini fiziksel cihazda test ettim."
+    ],
+    "en": [
+      "Field Management",
+      "Flutter · GPS · Firestore · Google Maps",
+      "Zone checks and attendance tracking for Osmangazi municipal field staff.",
+      "I handled GPS permissions and location updates with Geolocator. I displayed Firestore updates as markers in Google Maps. I worked on department selection, staff verification, a digital task card with entry and exit times and a central monitoring view. I tested the Android package on a physical device."
+    ],
+    "group": 1,
+    "assets": [
+      "/units.webp",
+      "/gate.webp",
+      "/hand.webp"
+    ],
+    "featured": true
+  },
+  {
+    "kind": "project",
+    "id": "stress",
+    "tr": [
+      "Öğrenci Stres Analizi",
+      "Python · pandas · scikit-learn",
+      "Öğrencilerin stres düzeyini tahmin etmek için iki modelin karşılaştırıldığı bitirme projesi.",
+      "1.100 öğrenciye ait stres faktörlerini pandas ile inceledim. Aynı tahmin problemi için karar ağacı ve rassal orman modellerini eğitip sonuçlarını karşılaştırdım."
+    ],
+    "en": [
+      "Student Stress Analysis",
+      "Python · pandas · scikit-learn",
+      "A graduation project comparing two models for predicting student stress levels.",
+      "I explored stress factors for 1,100 students with pandas, trained a decision tree and a random forest on the prediction task and compared their results."
+    ],
+    "group": 2,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "automation",
+    "tr": [
+      "Mobil Uygulama ile Endüstriyel Otomasyon ve PLC Kontrolü",
+      "Flutter · Dart · HTTP · JSON",
+      "İletişim Yazılım • Eylül 2023. Mobil arayüz üzerinden lamba ve sesli uyarı kontrolü için ekip çalışması.",
+      "Flutter arayüzünü geliştirdim. Dart ile HTTP GET ve PUT isteklerini, JSON dönüşümlerini ve asenkron hata yönetimini uyguladım. Mobil istemci 10 saniyede bir değer sorguluyor. Kullanıcı girişini 0 ve 1 ile sınırlandırdım."
+    ],
+    "en": [
+      "Mobile-Based Industrial Automation & PLC Control",
+      "Flutter · Dart · HTTP · JSON",
+      "İletişim Yazılım • September 2023. An internship team project for controlling a lamp and an audible alert from a phone.",
+      "I built the Flutter interface and implemented HTTP GET and PUT requests, JSON parsing and asynchronous error handling in Dart. The client polls every ten seconds. I restricted commands to 0 and 1."
+    ],
+    "group": 5,
+    "assets": [
+      "/plc-ui.webp",
+      "/api.webp"
+    ],
+    "featured": true
+  },
+  {
+    "kind": "project",
+    "id": "robot",
+    "tr": [
+      "Robotik Araç",
+      "Arduino Uno · L298N · PWM",
+      "Dört DC motorlu bir aracın hız ve yön kontrolü.",
+      "Ekip çalışması kapsamında aracın geliştirilmesine katıldım. İki motor sürücüsü üzerinden PWM ve yön sinyalleriyle hareket kontrolü üzerinde çalıştım."
+    ],
+    "en": [
+      "Robotic Vehicle",
+      "Arduino Uno · L298N · PWM",
+      "Speed and direction control for a four-motor vehicle.",
+      "I worked with my team to develop the vehicle and control its motion with PWM and direction signals through two motor drivers."
+    ],
+    "group": 5,
+    "assets": [
+      "/car0.webp",
+      "/car1.webp",
+      "/robot.mp4"
+    ],
+    "featured": true
+  },
+  {
+    "kind": "project",
+    "id": "plants",
+    "tr": [
+      "Bitki Veritabanı",
+      "JavaScript · Bootstrap · Flask",
+      "Arama, filtreleme, yorum ve yönetici paneli içeren bitki kataloğu.",
+      "Dört kişilik ekipte gereksinimleri analiz ettim. Arayüzü tasarladım, Adobe araçlarıyla prototipi oluşturdum ve raporu hazırladım."
+    ],
+    "en": [
+      "Plant Database",
+      "JavaScript · Bootstrap · Flask",
+      "A searchable plant catalogue with filters, comments and an admin panel.",
+      "On a team of four, I analysed requirements, designed the interface, prototyped it with Adobe tools and wrote the report."
+    ],
+    "group": 3,
+    "assets": [
+      "/plant5.webp",
+      "/plant3.webp",
+      "/plant8.webp"
+    ],
+    "featured": true
+  },
+  {
+    "kind": "project",
+    "id": "game",
+    "tr": [
+      "CubGame · 2D Oyun",
+      "C++ · OpenGL · GLUT",
+      "Seviye ilerledikçe zorlaşan iki boyutlu oyun.",
+      "Soyut sınıflar, kalıtım ve polimorfizm kullanan bir oyun geliştirdim. Player ve Enemy sınıfları soyut Cube sınıfından türetiliyor. Oyuncu beş canla başlıyor. Oyunda çarpışma algılama, can ve puan sistemleri bulunuyor."
+    ],
+    "en": [
+      "CubGame · 2D Game",
+      "C++ · OpenGL · GLUT",
+      "A two-dimensional game with progressively harder levels.",
+      "I contributed to an object-oriented game using abstract classes, inheritance and polymorphism. Player and Enemy derive from the abstract Cube class. The player starts with five lives. The game includes collision detection, lives and scoring."
+    ],
+    "group": 8,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "ontology",
+    "tr": [
+      "Şirket Ontolojisi",
+      "XML · XSD · Java · Maven · OWL API · Pellet",
+      "Bir şirketteki görev, rol ve kaynak ilişkilerinin modellenmesi.",
+      "İki kişilik ekipte departman, çalışan, rol ve projeler arasındaki ilişkileri inceledik. Şirketin XML kayıtlarını ve XSD şemasını modelledik. Java ve OWL API ile ontoloji oluşturmayı, Pellet ile çıkarım kavramını çalıştım."
+    ],
+    "en": [
+      "Company Ontology",
+      "XML · XSD · Java · Maven · OWL API · Pellet",
+      "A model of tasks, roles and resources within a company.",
+      "Our two-person team explored departments, employees, roles and projects and modelled company records in XML and XSD. I studied ontology creation with Java and OWL API and the concept of inference with Pellet."
+    ],
+    "group": 7,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "sort",
+    "tr": [
+      "Insertion Sort",
+      "Python · matplotlib",
+      "Dizi boyutu arttıkça sıralama süresinin nasıl değiştiğini inceleyen deney.",
+      "100 ile 10.000 eleman arasındaki dizilerde çalışma sürelerini ölçtüm. Zaman karmaşıklığını incelemek için ölçümleri grafiklere aktardım."
+    ],
+    "en": [
+      "Insertion Sort",
+      "Python · matplotlib",
+      "An experiment on how sorting time changes with input size.",
+      "I measured runtimes for arrays of 100 to 10,000 elements and plotted the measurements to examine time complexity."
+    ],
+    "group": 10,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "oyanus",
+    "tr": [
+      "OYANÜS",
+      "Gereksinim analizi · Proje yönetimi",
+      "Boş yer tespiti, plaka tanıma ve süre bazlı ücretlendirme için otopark sistemi tasarısı.",
+      "Kullanım senaryolarını, verileri ve iş kurallarını analiz ettim. Donanım, kalite güvencesi, bakım ve destek planlarını hazırlayıp ekiple sundum."
+    ],
+    "en": [
+      "OYANÜS",
+      "Requirements · Project planning",
+      "A parking system proposal covering occupancy, licence plate recognition and time-based billing.",
+      "I analysed use cases, data needs and business rules, planned hardware, quality assurance, maintenance and support, and presented with the team."
+    ],
+    "group": 4,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "techwheel",
+    "tr": [
+      "TechWheel",
+      "Pazar analizi · İş planı",
+      "Bisiklet kullanıcılarına yönelik mobil uygulama için iş planı.",
+      "Ekiple pazar ve rekabet analizini, gelir modelini ve operasyon planını içeren iş planına ve akademik sunuma katkıda bulundum."
+    ],
+    "en": [
+      "TechWheel",
+      "Market analysis · Business plan",
+      "A business plan for a cycling app.",
+      "I contributed to the team’s academic presentation and business plan covering competition, market research, revenue and operations."
+    ],
+    "group": 4,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "notes",
+    "tr": [
+      "Çevrimdışı Notlar",
+      "Flutter · SQLite",
+      "İletişim Yazılım stajında geliştirdiğim yerel not uygulaması.",
+      "Notların cihazda saklanması için SQLite tablosu oluşturdum. Flutter arayüzünden yeni not ekleme, kayıt güncelleme ve silme işlemlerini SQL sorgularına bağladım."
+    ],
+    "en": [
+      "Offline Notes",
+      "Flutter · SQLite",
+      "A local note-taking app built during my internship at İletişim Yazılım.",
+      "I created a SQLite table for storing notes on the device and connected the Flutter interface to SQL queries for creating, updating and deleting notes."
+    ],
+    "group": 6,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "bubble",
+    "tr": [
+      "Bubble Sort Performans Analizi",
+      "Python · matplotlib",
+      "Altı farklı dizi boyutunda sıralama süresini inceleyen algoritma analizi çalışması.",
+      "Rastgele tamsayılardan oluşan 100, 500, 1.000, 2.000, 5.000 ve 10.000 elemanlı dizilerin kopyalarını sıralayan bir deney hazırladım. Çalışma sürelerini saniye cinsinden ölçüp matplotlib ile çizgi grafiğine aktardım."
+    ],
+    "en": [
+      "Bubble Sort Benchmarks",
+      "Python · matplotlib",
+      "An algorithm analysis exercise measuring sorting time across six input sizes.",
+      "I designed an experiment that sorts copies of random integer arrays with 100, 500, 1,000, 2,000, 5,000 and 10,000 elements. I measured elapsed time in seconds and plotted the timings with matplotlib."
+    ],
+    "group": 10,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "project",
+    "id": "xml",
+    "tr": [
+      "XML Şema Doğrulama",
+      "XML · XSD",
+      "Öğrenci kayıtlarının yapısını ve veri türlerini sınayan ders çalışması.",
+      "Örnek belge öğrenci numarasını, adı, soyadı ve okul adını içeriyor. XSD şeması alan sırasını ve türlerini tanımlıyor. Örnek XML dosyası bu şemaya göre doğrulamadan geçti."
+    ],
+    "en": [
+      "XML Schema Validation",
+      "XML · XSD",
+      "A coursework example defining the structure and data types of a student record.",
+      "The sample record contains a student number, first and last names and a school name. The XSD defines field order and data types. The supplied XML document passed validation against the schema."
+    ],
+    "group": 7,
+    "assets": [],
+    "featured": false
+  },
+  {
+    "kind": "job",
+    "id": "job0",
+    "tr": [
+      "Mooving Spor Merkezi",
+      "Bilgisayar Mühendisi",
+      "Haz – Eki 2026",
+      "Mobil uygulama ve web panelinin veritabanını, yetkilendirmesini ve mağaza yayın süreçlerini yönettim."
+    ],
+    "en": [
+      "Mooving Spor Merkezi",
+      "Computer Engineer",
+      "Jun – Oct 2026",
+      "I built the database and access controls for the app and web dashboard and managed store releases."
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "job",
+    "id": "job1",
+    "tr": [
+      "Osmangazi Belediyesi",
+      "Veri ve Yazılım Birimi Stajyeri",
+      "Mar – Haz 2026",
+      "Saha personeli ve müdürlükler için iki mobil uygulama geliştirdim. Konum izinlerinden harita katmanına, fiziksel cihaz testinden kurum sunumuna kadar çalıştım."
+    ],
+    "en": [
+      "Osmangazi Belediyesi",
+      "Data & Software Intern",
+      "Mar – Jun 2026",
+      "I built two mobile apps for field staff and departments. My work spanned location permissions, map layers, device testing and the presentation to the municipality."
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "job",
+    "id": "job2",
+    "tr": [
+      "İletişim Yazılım",
+      "Bilgisayar Mühendisi Stajyeri",
+      "Ağu – Eyl 2023",
+      "Flutter arayüzünde veri doğrulama, JSON işleme ve periyodik API sorgulaması geliştirdim. IoT mühendisiyle birlikte lamba ve sesli uyarı kontrolü üzerinde çalıştım."
+    ],
+    "en": [
+      "İletişim Yazılım",
+      "Computer Engineering Intern",
+      "Aug – Sep 2023",
+      "I implemented input validation, JSON handling and periodic API polling in Flutter. I worked with an IoT engineer on lamp and audible alert controls."
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "skill",
+    "id": "skill0",
+    "tr": [
+      "Mobil",
+      "Flutter · Dart · State Management · Google Maps API"
+    ],
+    "en": [
+      "Mobile",
+      "Flutter · Dart · State Management · Google Maps API"
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "skill",
+    "id": "skill1",
+    "tr": [
+      "Web & Backend",
+      "HTML · CSS · JavaScript · RESTful API · Firebase · Supabase · SQL · MySQL · SQLite"
+    ],
+    "en": [
+      "Web & Backend",
+      "HTML · CSS · JavaScript · RESTful API · Firebase · Supabase · SQL · MySQL · SQLite"
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "skill",
+    "id": "skill2",
+    "tr": [
+      "Veri bilimi",
+      "Python · pandas · scikit-learn"
+    ],
+    "en": [
+      "Data science",
+      "Python · pandas · scikit-learn"
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "skill",
+    "id": "skill3",
+    "tr": [
+      "Diller ve araçlar",
+      "C · C++ · Java · Arduino · OpenGL · Git · Codemagic"
+    ],
+    "en": [
+      "Languages & tools",
+      "C · C++ · Java · Arduino · OpenGL · Git · Codemagic"
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "school",
+    "id": "school",
+    "tr": [
+      "Çanakkale Onsekiz Mart Üniversitesi",
+      "Bilgisayar Mühendisliği, Lisans",
+      "2020 – 2026"
+    ],
+    "en": [
+      "Çanakkale Onsekiz Mart Üniversitesi",
+      "BSc in Computer Engineering",
+      "2020 – 2026"
+    ],
+    "group": 1,
+    "assets": []
+  },
+  {
+    "kind": "file",
+    "id": "tr",
+    "tr": [
+      "CV TR"
+    ],
+    "en": [
+      "CV TR"
+    ],
+    "group": 1,
+    "assets": [
+      "/Esra-Mutlu-tr.pdf"
+    ]
+  },
+  {
+    "kind": "file",
+    "id": "en",
+    "tr": [
+      "CV EN"
+    ],
+    "en": [
+      "CV EN"
+    ],
+    "group": 1,
+    "assets": [
+      "/Esra-Mutlu-en.pdf"
+    ]
+  },
+  {
+    "kind": "file",
+    "id": "photo",
+    "tr": [
+      "Profil fotoğrafı"
+    ],
+    "en": [
+      "Portrait"
+    ],
+    "group": 1,
+    "assets": [
+      "/esra.jpg"
+    ]
+  },
+  {
+    "id": "departments",
+    "group": 1,
+    "tr": [
+      "Müdürlük Takip Uygulaması",
+      "Flutter · Supabase · Flutter Map",
+      "Osmangazi Belediyesi için müdürlük bazlı konum görüntüleme.",
+      "Müdürlük seçimi ve oturum açma adımlarını harita ekranına bağladım. Konum verilerini Supabase ile işledim ve haritadaki kayıtların ayrıntılarını ayrı bir görünümde sundum."
+    ],
+    "en": [
+      "Department Tracking",
+      "Flutter · Supabase · Flutter Map",
+      "A department-level location viewer for Osmangazi Municipality.",
+      "I connected department selection and sign-in to the map. I worked with location records in Supabase and displayed details for individual map entries."
+    ],
+    "assets": [],
+    "kind": "project",
+    "featured": false,
+    "hidden": false
+  },
+  {
+    "id": "imaging",
+    "group": 9,
+    "tr": [
+      "Görüntü İşleme Atölyesi",
+      "C# · Windows Forms · Bitmap",
+      "Gürültü azaltma ve kenar vurgulama üzerine ekip çalışması.",
+      "Ders projesinde medyan ve Gauss filtrelerini karşılaştırdık. Bulanıklaştırılmış görüntüyü orijinalden çıkararak kenar bilgisini ayırdık ve tekrar görüntüyle birleştirdik."
+    ],
+    "en": [
+      "Image Processing Lab",
+      "C# · Windows Forms · Bitmap",
+      "A team exercise in noise reduction and edge enhancement.",
+      "We compared median and Gaussian filters in a coursework project. We isolated edges by subtracting a blurred image from the original and recombined the result with the image."
+    ],
+    "assets": [],
+    "kind": "project",
+    "featured": false,
+    "hidden": false
+  },
+  {
+    "id": "smart-iot",
+    "group": 11,
+    "tr": [
+      "Smart IoT Automation Platform",
+      "C# · .NET 10 · EF Core · SQLite · JWT",
+      "Fiziksel donanımdan bağımsız, yapay zekâ destekli kişisel öğrenme projesi.",
+      "Yerel eğitim ortamında hesap oluşturma, kullanıcıya özel cihaz yönetimi, simüle sıcaklık ve nem verileri ile web paneli bulunuyor. Swagger üzerinden API sözleşmesi incelenebiliyor."
+    ],
+    "en": [
+      "Smart IoT Automation Platform",
+      "C# · .NET 10 · EF Core · SQLite · JWT",
+      "An AI-assisted personal learning project with virtual devices.",
+      "The local learning environment includes account registration, per-user device management, simulated temperature and humidity and a web console. Swagger exposes the API contract."
+    ],
+    "assets": [],
+    "kind": "project",
+    "featured": false,
+    "hidden": false
+  }
+]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:element name="student">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="st_id"/>
+        <xs:element ref="std_Name"/>
+        <xs:element ref="Clg_Name"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="st_id" type="xs:integer"/>
+  <xs:element name="std_Name">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="FN"/>
+        <xs:element ref="LN"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="FN" type="xs:NCName"/>
+  <xs:element name="LN" type="xs:NCName"/>
+  <xs:element name="Clg_Name" type="xs:string"/>
+</xs:schema>
